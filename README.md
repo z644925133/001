@@ -17,7 +17,7 @@
 
 | 格式 | 链接 |
 |------|------|
-| EXE 免安装 | [Pomodoro.exe](../../releases/latest/download/Pomodoro.exe) |
+| EXE 免安装 | [Pomodoro.exe](https://github.com/z644925133/001/releases/latest/download/Pomodoro.exe) |
 | Python 源码 | [pomodoro.py](pomodoro.py) |
 
 > EXE 文件约 12 MB，包含完整 Python 运行时，双击即可运行，无需安装任何依赖。
